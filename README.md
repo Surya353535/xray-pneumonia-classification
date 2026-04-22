@@ -28,7 +28,7 @@ Possible overfitting
 Use larger datasets
 Improve model interpretability
 Explore advanced architectures
-##⚖️ Ethics
+## ⚖️ Ethics
 Public dataset (CC BY 4.0)
 No personal data used
 ## 🛠️ Tools
